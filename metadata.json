@@ -1,0 +1,5 @@
+{
+  "name": "Copy of BioTransport: 跨膜运输模拟器",
+  "description": "一个交互式的生物学教学工具，模拟细胞膜的被动运输（自由扩散、协助扩散）和主动运输过程。包含AI助教解答疑难问题。",
+  "requestFramePermissions": []
+}
